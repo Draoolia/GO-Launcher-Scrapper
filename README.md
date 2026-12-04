@@ -15,9 +15,9 @@
 ### ✨ Fonctionnalités principales
 
 * 🕷️ **Scraping d'URL :** Extraction, analyse et structuration automatique du contenu et des données de pages web (via `requests`, `BeautifulSoup` et `lxml`).
-* 
+ 
 * 🌐 **Interface bilingue instantanée (FR / EN) :** Sélecteur *Langue / Language* permettant de basculer immédiatement l'intégralité de l'interface (onglets, boutons, messages, tableaux, etc.) sans redémarrer l'application.
-* 
+ 
 * 📦 **Compilation autonome :** Script de build inclus pour générer facilement un exécutable Windows (`.exe`) prêt à l'emploi.
 
 ### 📂 Contenu du zip / dépôt
@@ -56,9 +56,9 @@ python GOLauncherSourceStudio.py
 ### ✨ Key Features
 
 * 🕷️ **URL Scraping:** Automated extraction, parsing, and structuring of web page content and data (powered by `requests`, `BeautifulSoup`, and `lxml`).
-* 
+ 
 * 🌐 **Instant Bilingual UI (FR / EN):** Built-in *Langue / Language* switcher that immediately translates the entire interface (tabs, buttons, messages, tables, etc.) on the fly.
-* 
+ 
 * 📦 **Standalone Build:** Includes a build script to easily compile the app into a standalone Windows executable (`.exe`).
 
 ### 📂 Archive / Repository Contents
