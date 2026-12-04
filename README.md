@@ -1,6 +1,6 @@
 <div align="center">
 
-# GOLauncherSourceStudio 🚀
+# GOLauncher Source Studio 🚀
 
 **🌐 Langue / Language :** [**🇫🇷 Français**](#-français) | [**🇬🇧 English**](#-english)
 
